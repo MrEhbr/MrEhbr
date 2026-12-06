@@ -21,9 +21,10 @@ Senior software engineer · Rust + Go
 <!--START_SECTION:activity-->
 ## Recent activity
 
-- ⬆️ Pushed to [MrEhbr/yokoku](https://github.com/MrEhbr/yokoku)
-- ⬆️ Pushed to [MrEhbr/nvim-config](https://github.com/MrEhbr/nvim-config)
 - ⬆️ Pushed to [MrEhbr/nur-packages](https://github.com/MrEhbr/nur-packages)
+- ⬆️ Pushed to [MrEhbr/yokoku](https://github.com/MrEhbr/yokoku)
+- ⬆️ Pushed to [MrEhbr/sidekick.nvim](https://github.com/MrEhbr/sidekick.nvim)
+- ⬆️ Pushed to [MrEhbr/nvim-config](https://github.com/MrEhbr/nvim-config)
 <!--END_SECTION:activity-->
 
 <div align="center">
