@@ -9,8 +9,8 @@ Senior software engineer · Rust + Go
 <!--START_SECTION:repos-->
 ## Projects
 
-- **[resh](https://github.com/MrEhbr/resh)** — Session picker for the Rex terminal: configured, running and zoxide sessions with live previews
 - **[yokoku](https://github.com/MrEhbr/yokoku)** — Self-hosted manager for a movie and TV library: tracks releases, imports torrents from Transmission and organizes files for Jellyfin.
+- **[resh](https://github.com/MrEhbr/resh)** — Session picker for the Rex terminal: configured, running and zoxide sessions with live previews
 - **[pgsense-rs](https://github.com/MrEhbr/pgsense-rs)** — A rule-based Rust service that monitors PostgreSQL logical replication streams to detect sensitive data and trigger real-time alerts.
 - **[confmark](https://github.com/MrEhbr/confmark)** — Bidirectional Markdown (CommonMark+GFM) <-> Confluence Storage Format converter (Rust lib + CLI)
 - **[pgxext](https://github.com/MrEhbr/pgxext)** — A set of libraries for working with https://github.com/jackc/pgx
@@ -22,10 +22,11 @@ Senior software engineer · Rust + Go
 <!--START_SECTION:activity-->
 ## Recent activity
 
+- ⬆️ Pushed to [MrEhbr/resh](https://github.com/MrEhbr/resh)
 - ⬆️ Pushed to [MrEhbr/nur-packages](https://github.com/MrEhbr/nur-packages)
+- ⬆️ Pushed to [MrEhbr/nix-config](https://github.com/MrEhbr/nix-config)
 - ⬆️ Pushed to [MrEhbr/yokoku](https://github.com/MrEhbr/yokoku)
 - ⬆️ Pushed to [MrEhbr/sidekick.nvim](https://github.com/MrEhbr/sidekick.nvim)
-- ⬆️ Pushed to [MrEhbr/nvim-config](https://github.com/MrEhbr/nvim-config)
 <!--END_SECTION:activity-->
 
 <div align="center">
