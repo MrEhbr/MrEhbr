@@ -22,8 +22,8 @@ Senior software engineer · Rust + Go
 <!--START_SECTION:activity-->
 ## Recent activity
 
-- ⬆️ Pushed to [MrEhbr/resh](https://github.com/MrEhbr/resh)
 - ⬆️ Pushed to [MrEhbr/nur-packages](https://github.com/MrEhbr/nur-packages)
+- ⬆️ Pushed to [MrEhbr/resh](https://github.com/MrEhbr/resh)
 - ⬆️ Pushed to [MrEhbr/nix-config](https://github.com/MrEhbr/nix-config)
 - ⬆️ Pushed to [MrEhbr/yokoku](https://github.com/MrEhbr/yokoku)
 - ⬆️ Pushed to [MrEhbr/sidekick.nvim](https://github.com/MrEhbr/sidekick.nvim)
