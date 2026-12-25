@@ -22,11 +22,11 @@ Senior software engineer · Rust + Go
 <!--START_SECTION:activity-->
 ## Recent activity
 
-- ⬆️ Pushed to [MrEhbr/nix-config](https://github.com/MrEhbr/nix-config)
-- ⬆️ Pushed to [MrEhbr/nvim-config](https://github.com/MrEhbr/nvim-config)
-- 🔀 Merged PR [#1](https://github.com/MrEhbr/nix-config/pull/1) in [MrEhbr/nix-config](https://github.com/MrEhbr/nix-config)
-- 📥 Opened PR [#1](https://github.com/MrEhbr/nix-config/pull/1) in [MrEhbr/nix-config](https://github.com/MrEhbr/nix-config)
-- ⬆️ Pushed to [MrEhbr/nosleep](https://github.com/MrEhbr/nosleep)
+- 🔀 Merged PR [#4](https://github.com/MrEhbr/sqlc-gen-go/pull/4) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
+- 📥 Opened PR [#4](https://github.com/MrEhbr/sqlc-gen-go/pull/4) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
+- 🔀 Merged PR [#3](https://github.com/MrEhbr/sqlc-gen-go/pull/3) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
+- 📥 Opened PR [#3](https://github.com/MrEhbr/sqlc-gen-go/pull/3) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
+- 🔎 Reviewed PR [#2](https://github.com/MrEhbr/sqlc-gen-go/pull/2) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
 <!--END_SECTION:activity-->
 
 <div align="center">
