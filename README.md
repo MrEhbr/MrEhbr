@@ -9,8 +9,8 @@ Senior software engineer · Rust + Go
 <!--START_SECTION:repos-->
 ## Projects
 
-- **[nosleep](https://github.com/MrEhbr/nosleep)** — macOS menubar app that stops your Mac from sleeping, even on battery with the lid closed
 - **[yokoku](https://github.com/MrEhbr/yokoku)** — Self-hosted manager for a movie and TV library: tracks releases, imports torrents from Transmission and organizes files for Jellyfin.
+- **[nosleep](https://github.com/MrEhbr/nosleep)** — macOS menubar app that stops your Mac from sleeping, even on battery with the lid closed
 - **[resh](https://github.com/MrEhbr/resh)** — Session picker for the Rex terminal: configured, running and zoxide sessions with live previews
 - **[pgsense-rs](https://github.com/MrEhbr/pgsense-rs)** — A rule-based Rust service that monitors PostgreSQL logical replication streams to detect sensitive data and trigger real-time alerts.
 - **[confmark](https://github.com/MrEhbr/confmark)** — Bidirectional Markdown (CommonMark+GFM) <-> Confluence Storage Format converter (Rust lib + CLI)
@@ -23,10 +23,10 @@ Senior software engineer · Rust + Go
 ## Recent activity
 
 - ⬆️ Pushed to [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
-- 🔀 Merged PR [#4](https://github.com/MrEhbr/sqlc-gen-go/pull/4) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
-- 📥 Opened PR [#4](https://github.com/MrEhbr/sqlc-gen-go/pull/4) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
+- 🔀 Merged PR [#5](https://github.com/MrEhbr/sqlc-gen-go/pull/5) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
+- 📥 Opened PR [#5](https://github.com/MrEhbr/sqlc-gen-go/pull/5) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
 - 🌱 Created branch in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
-- 🔀 Merged PR [#3](https://github.com/MrEhbr/sqlc-gen-go/pull/3) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
+- 🔀 Merged PR [#4](https://github.com/MrEhbr/sqlc-gen-go/pull/4) in [MrEhbr/sqlc-gen-go](https://github.com/MrEhbr/sqlc-gen-go)
 <!--END_SECTION:activity-->
 
 <div align="center">
